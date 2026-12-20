@@ -1,0 +1,4 @@
+,K-Means,Gaussian Mixture,Agglomerative (Ward)
+K-Means,1.0,0.6988,0.7835
+Gaussian Mixture,0.6988,1.0,0.5197
+Agglomerative (Ward),0.7835,0.5197,1.0

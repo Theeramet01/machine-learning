@@ -1,0 +1,16 @@
+EEG Emotion and Stress Recognition Dataset (Kaggle)
+https://www.kaggle.com/datasets/freshersstaff/eeg-emotion-and-stress-recognition-dataset
+
+File used : features_raw.csv (4.7 MB)
+
+Shape     : 8,064 rows x 33 columns
+            32 EEG channels + 1 empty column ("Unnamed: 32", caused by a "," at the end of every line)
+Rows      : 1 row = 1 sample (time point)
+Sampling  : 128 Hz -> 8,064 / 128 = 63 seconds
+Channels  : Fp1, AF3, F3, F7, FC5, FC1, C3, T7, CP5, CP1, P3, P7, PO3, O1, Oz, Pz,
+            Fp2, AF4, Fz, F4, F8, FC6, FC2, Cz, C4, T8, CP6, CP2, P4, P8, PO4, O2
+            (international 10-20 system, same order and format as the DEAP dataset:
+             32 channels, 128 Hz, 63 s per trial)
+Unit      : microvolt (uV)
+Missing   : none (after removing the empty column)
+Label     : none -> unsupervised clustering, evaluated with internal metrics only

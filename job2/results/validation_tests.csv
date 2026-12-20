@@ -1,0 +1,4 @@
+test,real,null_mean,null_std,p_value
+stability_ARI_20_seeds,0.9805,,0.0159,
+silhouette_vs_one_gaussian,0.2784,0.245,0.0193,0.06
+time_switches_31_windows,14.0,15.4706,2.7321,0.365

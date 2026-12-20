@@ -1,0 +1,4 @@
+model,n_clusters,silhouette,davies_bouldin,calinski_harabasz,cluster_sizes,state_switches
+K-Means,2,0.2784,1.363,62.0133,61/62,23
+Gaussian Mixture,2,0.2408,1.4695,51.8848,55/68,19
+Agglomerative (Ward),2,0.268,1.4114,57.6911,57/66,19
