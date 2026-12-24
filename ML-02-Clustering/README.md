@@ -53,7 +53,7 @@ flowchart TD
 ## Project Structure
 
 ```text
-job2/
+ML-02-Clustering/
 ├── k_cluster_run.py      # Runs the whole project.
 ├── load_data.py          # Step 1: features_raw.csv -> results/eeg_raw.csv
 ├── preprocess.py         # Step 2: filter + windows + features -> results/eeg_features.csv
@@ -183,7 +183,7 @@ Cluster 1 has much more absolute delta–theta–alpha power on almost every cha
 
 ## Installation on Windows
 
-Run the following PowerShell commands from the `job2` folder. Use **64-bit Python 3.13**.
+Run the following PowerShell commands from the `ML-02-Clustering` folder. Use **64-bit Python 3.13**.
 
 ### 1. Set Up
 

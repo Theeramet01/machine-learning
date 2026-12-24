@@ -89,7 +89,7 @@ flowchart LR
 ```powershell
 cd $HOME\Documents
 git clone https://github.com/Theeramet01/machine-learning.git
-cd machine-learning\job2
+cd machine-learning\ML-02-Clustering
 ```
 
 > `cd` = เข้าไปในโฟลเดอร์ ส่วน `git clone` = คัดลอกโปรเจกต์จาก GitHub มาไว้ในเครื่อง
@@ -99,12 +99,12 @@ cd machine-learning\job2
 1. เข้า https://www.kaggle.com/datasets/freshersstaff/eeg-emotion-and-stress-recognition-dataset
 2. กดปุ่ม **Download** ด้านขวาบน จะได้ไฟล์ `archive.zip`
 3. คลิกขวาที่ `archive.zip` เลือก **Extract All…** จะได้ไฟล์ `features_raw.csv`
-4. ย้าย `features_raw.csv` ไปไว้ในโฟลเดอร์ `job2\EEG-Dataset\`
+4. ย้าย `features_raw.csv` ไปไว้ในโฟลเดอร์ `ML-02-Clustering\EEG-Dataset\`
 
 เมื่อเสร็จ โครงสร้างต้องเป็นแบบนี้:
 
 ```text
-job2/
+ML-02-Clustering/
 └── EEG-Dataset/
     ├── README.md
     └── features_raw.csv   ← ไฟล์ที่เพิ่งใส่
@@ -118,7 +118,7 @@ job2/
 
 **Virtual environment (venv)** คือ "กล่อง" ที่แยกไลบรารีของโปรเจกต์นี้ออกจากโปรเจกต์อื่น ไม่ให้เวอร์ชันชนกัน
 
-ใน PowerShell (ต้องอยู่ในโฟลเดอร์ `job2`) พิมพ์:
+ใน PowerShell (ต้องอยู่ในโฟลเดอร์ `ML-02-Clustering`) พิมพ์:
 
 ```powershell
 py -3.13 -m venv .venv
@@ -173,7 +173,7 @@ Done! See results/ (csv) and figures/ (png)
 
 ### รันใน VS Code
 
-1. เปิด VS Code แล้วไปที่ **File → Open Folder…** เลือกโฟลเดอร์ `job2`
+1. เปิด VS Code แล้วไปที่ **File → Open Folder…** เลือกโฟลเดอร์ `ML-02-Clustering`
 2. กด `Ctrl+Shift+P` พิมพ์ `Python: Select Interpreter` แล้วเลือกตัวที่มี `.venv`
 3. เปิดไฟล์ `k_cluster_run.py` แล้วกดปุ่ม ▶ (Run Python File) มุมขวาบน
 
@@ -374,7 +374,7 @@ K-Means วัด "ระยะห่าง" ระหว่างจุด ถ�
 | อาการ | สาเหตุ | วิธีแก้ |
 |---|---|---|
 | `py : The term 'py' is not recognized` | ติดตั้ง Python ไม่ครบ | ติดตั้ง Python ใหม่ และติ๊ก **Add python.exe to PATH** |
-| `FileNotFoundError: ... features_raw.csv` | ไม่ได้วางไฟล์ข้อมูล หรือวางผิดที่ | ย้ายไฟล์ไปไว้ที่ `job2\EEG-Dataset\features_raw.csv` |
+| `FileNotFoundError: ... features_raw.csv` | ไม่ได้วางไฟล์ข้อมูล หรือวางผิดที่ | ย้ายไฟล์ไปไว้ที่ `ML-02-Clustering\EEG-Dataset\features_raw.csv` |
 | `FileNotFoundError: ... results\eeg_raw.csv` (หรือไฟล์อื่นใน results) | รันขั้นหลังก่อนขั้นแรก | รัน `k_cluster_run.py` หรือรันทีละขั้นตามลำดับ |
 | `ModuleNotFoundError: No module named 'sklearn'` | ไม่ได้ใช้ python ใน `.venv` หรือยังไม่ได้ติดตั้งไลบรารี | ใช้ `.\.venv\Scripts\python.exe` นำหน้าคำสั่ง และรันคำสั่งติดตั้งใน ส่วนที่ 3 อีกครั้ง |
 | VS Code ไม่เจอไลบรารี (มีเส้นหยักใต้ `import`) | เลือก interpreter ผิดตัว | `Ctrl+Shift+P` แล้วเลือก `Python: Select Interpreter` และเลือกตัวที่มี `.venv` |

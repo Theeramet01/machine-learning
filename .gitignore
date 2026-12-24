@@ -226,7 +226,7 @@ __marimo__/
 job1/data/
 *.zip
 
-# job2: raw data (download from Kaggle, recreated by load_data.py)
-job2/EEG-Dataset/*.csv
-job2/results/eeg_raw.csv
+# ML-02-Clustering: raw data (download from Kaggle, recreated by load_data.py)
+ML-02-Clustering/EEG-Dataset/*.csv
+ML-02-Clustering/results/eeg_raw.csv
 __pycache__/
