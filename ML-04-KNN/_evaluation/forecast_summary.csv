@@ -1,0 +1,6 @@
+model,rmse_half_hour,rmse_day,mae_day
+Same as today,0.2768,4.4791,2.3674
+Same weekday last week,0.2797,5.0449,2.776
+7-day mean,0.217,4.0352,2.1674
+"Half today, half 7-day mean",0.2298,3.8826,2.085
+"KNN, K=51",0.2173,3.8499,2.0757

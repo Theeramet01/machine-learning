@@ -1,0 +1,13 @@
+weights,metric,k,cv_accuracy
+uniform,euclidean,21,0.8116
+uniform,euclidean,51,0.8145
+uniform,euclidean,101,0.8138
+uniform,manhattan,21,0.8105
+uniform,manhattan,51,0.8134
+uniform,manhattan,101,0.8135
+distance,euclidean,21,0.8096
+distance,euclidean,51,0.8134
+distance,euclidean,101,0.8141
+distance,manhattan,21,0.8091
+distance,manhattan,51,0.8127
+distance,manhattan,101,0.8132

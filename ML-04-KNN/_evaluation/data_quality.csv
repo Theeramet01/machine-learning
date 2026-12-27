@@ -1,0 +1,9 @@
+item,value
+raw_rows,367640
+raw_homes,600
+standard_tariff_homes,488
+removed_zero_or_missing_days,2525
+train_homes,360
+train_rows,28800
+test_homes,90
+test_rows,7200

@@ -1,0 +1,5 @@
+compare,rmse_day_gain,ci95_low,ci95_high
+Same as today - KNN,0.6292,0.3968,0.8829
+Same weekday last week - KNN,1.195,0.8961,1.6128
+7-day mean - KNN,0.1853,0.0933,0.3158
+"Half today, half 7-day mean - KNN",0.0327,-0.0172,0.088

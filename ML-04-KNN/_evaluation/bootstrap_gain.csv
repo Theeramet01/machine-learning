@@ -1,0 +1,4 @@
+compare,accuracy_gain,ci95_low,ci95_high
+KNN tuned - Same as today,0.0306,0.0201,0.0407
+KNN tuned - Decision Tree (ML-03),0.0022,-0.0033,0.0075
+"KNN tuned - KNN, K=1",0.071,0.0589,0.0824

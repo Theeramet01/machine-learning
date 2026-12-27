@@ -1,0 +1,13 @@
+classes,model,accuracy,macro_f1
+2,Same as today,0.8761,0.876
+2,Decision Tree (ML-03),0.8954,0.8953
+2,"KNN, K=1",0.8554,0.8553
+2,"KNN, tuned",0.8961,0.8961
+3,Same as today,0.8119,0.8092
+3,Decision Tree (ML-03),0.8403,0.8377
+3,"KNN, K=1",0.7715,0.7686
+3,"KNN, tuned",0.8425,0.8413
+4,Same as today,0.7228,0.715
+4,Decision Tree (ML-03),0.7636,0.7578
+4,"KNN, K=1",0.6874,0.6799
+4,"KNN, tuned",0.7667,0.7617

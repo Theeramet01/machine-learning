@@ -233,3 +233,6 @@ __pycache__/
 
 # ML-03-Classification: raw data (downloaded by download_data.py)
 ML-03-Classification/data_/*.csv
+
+# ML-04-KNN: raw data (downloaded by _code/download_data.py)
+ML-04-KNN/_data/*.csv

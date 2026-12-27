@@ -1,0 +1,2 @@
+features,k,scale,weights,metric,cv_accuracy
+4 usage,51,True,uniform,euclidean,0.8145
