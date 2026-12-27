@@ -1,0 +1,2 @@
+criterion,max_depth,min_samples_leaf,min_samples_split,best_cv_accuracy
+entropy,6,50,2,0.8115

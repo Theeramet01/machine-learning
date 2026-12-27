@@ -1,0 +1,5 @@
+model,accuracy,precision,recall,f1
+Binary: always 'not High',0.6678,0.0,0.0,0.0
+Binary: same as today,0.8992,0.8512,0.8441,0.8476
+Binary: tuned tree,0.9128,0.8896,0.842,0.8651
+3 classes: tuned tree,0.8403,0.8378,0.8376,0.8377

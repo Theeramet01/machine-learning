@@ -1,0 +1,10 @@
+item,value
+rows (home-days),367640
+homes,600
+first day,2011-11-25
+last day,2014-02-27
+missing values,589
+days with zero usage,2168
+mean kWh per day,11.04
+median kWh per day,8.15
+max kWh per day,277.97

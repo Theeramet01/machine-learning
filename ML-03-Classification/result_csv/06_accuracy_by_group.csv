@@ -1,0 +1,7 @@
+group,Same as today,Tree baseline,Tree tuned,Random Forest,rows
+level changes,0.0,0.4276,0.3419,0.3833,1354
+level stays the same,1.0,0.8553,0.9557,0.9555,5846
+ACORN-U,0.8438,0.7812,0.8688,0.8656,320
+Adversity,0.8027,0.7734,0.8391,0.8495,1840
+Affluent,0.8214,0.7845,0.8378,0.8454,3040
+Comfortable,0.801,0.7605,0.8405,0.8475,2000

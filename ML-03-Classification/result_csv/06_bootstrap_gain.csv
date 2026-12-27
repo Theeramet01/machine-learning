@@ -1,0 +1,4 @@
+compare,accuracy_gain,ci95_low,ci95_high
+Tree tuned - Same as today,0.0283,0.0194,0.0376
+Tree tuned - Tree baseline,0.0654,0.0543,0.0768
+Random Forest - Tree tuned,0.0076,0.0028,0.0122

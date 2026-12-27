@@ -230,3 +230,6 @@ job1/data/
 ML-02-Clustering/EEG-Dataset/*.csv
 ML-02-Clustering/results/eeg_raw.csv
 __pycache__/
+
+# ML-03-Classification: raw data (downloaded by download_data.py)
+ML-03-Classification/data_/*.csv
